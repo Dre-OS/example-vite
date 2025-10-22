@@ -23,5 +23,5 @@ If you are developing a production application, we recommend using TypeScript wi
 
 ## Run the Docker Container
 ```sh
-    docker run -d --rm -p 3000:3000 --name my-vite-container my-vite-app-dev
+    docker run -d --rm -p 8081:3000 --name my-vite-container my-vite-app-dev
 ```
